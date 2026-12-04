@@ -54,7 +54,7 @@ translation:
 在本讲座中，我们将
 
 1. 系统地介绍函数，涵盖语法和使用场景，以及
-2. 学习构建我们自己的用户自定义函数。
+2. 学习如何构建我们自己的用户自定义函数。
 
 我们将使用以下导入。
 
@@ -294,6 +294,7 @@ quad(lambda x: x**3, 0, 2)
 
 ## 应用
 
+
 ### 随机抽取
 
 再次考虑 {doc}`前一讲 <python_by_example>` 中的以下代码
@@ -432,7 +433,7 @@ m(7, 2, 4)
 
 基本上，递归函数是一个调用自身的函数。
 
-例如，考虑在某个 t 时计算 $x_t$ 的问题，其中
+例如，考虑在某个 $t$ 时计算 $x_t$ 的问题，其中
 
 ```{math}
 :label: xseqdoub
@@ -681,7 +682,7 @@ print([x(i) for i in range(10)])
 :label: func_ex5
 ```
 
-使用递归重写[练习 1](factorial_exercise) 中的函数 `factorial()`。
+使用递归重写来自 [练习 1](factorial_exercise) 的函数 `factorial()`。
 
 ```{exercise-end}
 ```
